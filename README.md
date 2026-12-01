@@ -10,7 +10,8 @@
   **Data Science & Artificial Intelligence Undergraduate**
 
   Technological University Dublin · Dublin, Ireland
-
+  
+  <br>
 
   <a href="https://www.linkedin.com/in/marcela-salomoni-poli-996b56354">
     <img src="https://img.shields.io/badge/LinkedIn-E8EFE9?style=flat-square&logo=linkedin&logoColor=476757&labelColor=E8EFE9" alt="LinkedIn" height="26">
@@ -24,7 +25,7 @@
     <img src="https://img.shields.io/badge/GitHub-E8EFE9?style=flat-square&logo=github&logoColor=476757&labelColor=E8EFE9" alt="GitHub" height="26">
   </a>
 
-  <br><br>
+  <br>
 
 </div>
 

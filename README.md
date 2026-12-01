@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <sub>DATA SCIENCE &nbsp; / &nbsp; ARTIFICIAL INTELLIGENCE &nbsp; / &nbsp; SOFTWARE ENGINEERING</sub>
+  <sub>DATA SCIENCE | ANALYTICS &nbsp; / &nbsp; ARTIFICIAL INTELLIGENCE &nbsp; / &nbsp; SOFTWARE ENGINEERING</sub>
 
   <br><br>
 
@@ -89,10 +89,6 @@ A competitive engineering and systems challenge hosted by Huawei, focused on sol
 
 <br>
 
-[Explore GitHub Profile](https://github.com/marcelaspoli)
-
-<br>
-
 ---
 
 #### 02. 311 Data Analysis — Large-Scale Civic Data Analytics
@@ -116,7 +112,7 @@ An exploratory data analysis and computational processing pipeline for high-volu
 ![Big Data](https://img.shields.io/badge/Big_Data-E8EFE9?style=flat-square)
 ![EDA](https://img.shields.io/badge/EDA-E8EFE9?style=flat-square)
 
-<sub>STATUS &nbsp; / &nbsp; Active development & analytical modeling</sub>
+<sub>STATUS &nbsp; / &nbsp; Tableau visualisations in development </sub>
 
 <br>
 
@@ -155,6 +151,40 @@ A modular evaluation framework designed to assess the accuracy, consistency, and
 <br>
 
 [View Repository](https://github.com/marcelaspoli/AI_Reliability)
+
+<br>
+
+#### 04. Sleep & Lifestyle Analytics — Personal Data Analysis & Interactive Visualisation
+
+**Data Analytics · Statistical Analysis · Data Visualisation**
+
+For my Data-Centric Programming module, I worked on an end-to-end data analytics project investigating the relationships between lifestyle habits, sleep patterns, and morning behaviour using a self-collected dataset and an interactive desktop application.
+
+**Project Scope**
+
+- **Objective:** Investigate how caffeine consumption, dietary habits, meal timing, and daily routines relate to sleep quality, sleep duration, and morning behaviour.
+- **Data Engineering:** Personal data collection, dataset preparation, data cleaning, temporal transformations, and categorical feature encoding.
+- **Statistical Analysis:** Exploratory data analysis, comparative analysis, and Pearson correlation analysis to identify behavioural patterns and relationships between variables.
+- **Interactive Application:** Development of a menu-based desktop interface featuring dynamic visualisations, dataset filtering, automated summary statistics, and CSV export functionality.
+- **Applied Focus:** Transforming real-world observations into meaningful, data-driven insights while recognising the limitations of correlation and observational data.
+
+**Technologies & Concepts**
+
+![Python](https://img.shields.io/badge/Python-E8EFE9?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-E8EFE9?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-E8EFE9?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-E8EFE9?style=flat-square)
+![Tkinter](https://img.shields.io/badge/Tkinter-E8EFE9?style=flat-square)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-E8EFE9?style=flat-square)
+![Statistical Analysis](https://img.shields.io/badge/Statistical_Analysis-E8EFE9?style=flat-square)
+![Data Visualisation](https://img.shields.io/badge/Data_Visualisation-E8EFE9?style=flat-square)
+![Exploratory Data Analysis](https://img.shields.io/badge/Exploratory_Data_Analysis-E8EFE9?style=flat-square)
+
+<sub>STATUS &nbsp; / &nbsp; Completed · Fully implemented interactive analytics application</sub>
+
+<br>
+
+[View Repository](https://github.com/marcelaspoli/DCP_Project)
 
 <br>
 

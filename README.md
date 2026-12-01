@@ -3,7 +3,7 @@
 
   <sub>DATA SCIENCE | ANALYTICS &nbsp; / &nbsp; ARTIFICIAL INTELLIGENCE &nbsp; / &nbsp; SOFTWARE ENGINEERING</sub>
 
-  <br><br>
+  <br>
 
   # Marcela Poli
 
@@ -11,12 +11,6 @@
 
   Technological University Dublin · Dublin, Ireland
 
-  <br>
-
-  <i>Driven to design and build intelligent data pipelines, scalable software,<br>
-  and high-impact AI solutions.</i>
-
-  <br><br>
 
   <a href="https://www.linkedin.com/in/marcela-salomoni-poli-996b56354">
     <img src="https://img.shields.io/badge/LinkedIn-E8EFE9?style=flat-square&logo=linkedin&logoColor=476757&labelColor=E8EFE9" alt="LinkedIn" height="26">

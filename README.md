@@ -37,10 +37,6 @@
 
 I am a **Year 2 Data Science & Artificial Intelligence undergraduate** at **Technological University Dublin (TU Dublin)**, aspiring to build a career as a **Data Scientist and AI Engineer**.
 
-My interests lie at the intersection of intelligent systems, scalable software engineering, computational optimization, and data-driven problem solving.
-
-I approach technical challenges with analytical discipline, creativity, and a commitment to building technology that delivers measurable value.
-
 <br>
 
 | | |
